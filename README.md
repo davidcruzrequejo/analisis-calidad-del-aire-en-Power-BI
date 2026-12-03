@@ -59,7 +59,7 @@ Los datos originales están en `data/raw` y los conjuntos listos para Power BI e
 ## ⚠️ Limitaciones
 
 - Las correlaciones usan la media de todas las estaciones de la ciudad: ocultan diferencias entre zonas y no demuestran causalidad, en el dashboard interactivo se pueden seleccionar las medidas por municipio en caso de la Comunidad de Madrid y por distrito en caso de la ciudad de Madrid, para poder ver el detalle de los datos por zona.
-- Los umbrales se comparan con promedios diarios como referencia visual, aunque la normativa define cada uno para periodos distintos (anual, diario o media de 8 horas). Sin embargo, en el dashboard se permite seleccionar el detalle (año, mes, día) en el eje temporal de los gráficos para cada contaminante seleccionado, de forma que los gráficos permiten visualizar la diferencia con el umbral y su magnitud correspondiente.
+- Los umbrales se comparan con promedios diarios como referencia visual.
 - Las estaciones de estos conjuntos no miden CO₂ ni CH₄. Los gases de efecto invernadero proceden solo del inventario anual (1990-2023), que no puede cruzarse día a día con la meteorología y termina antes que las series de calidad del aire.
 - No todas las estaciones miden todos los contaminantes, por lo que hay huecos en algunos municipios. Se muestra la tabla de medidas por estación en la hoja del dashboard correspondiente a contaminantes por municipio, para ver el detalle de que medidas se dispone.
 
