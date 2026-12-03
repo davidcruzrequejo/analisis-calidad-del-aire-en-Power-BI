@@ -16,8 +16,6 @@ El dashboard permite:
 
 ## 🔎 Hallazgos principales
 
-> Cifras reproducibles con [`scripts/hallazgos.py`](scripts/hallazgos.py). Son relaciones estadísticas, no prueban causalidad.
-
 **1. La meteorología condiciona las concentraciones** (correlación de Spearman entre medias diarias de la ciudad de Madrid; 1.914 días entre 2021 y abril de 2026):
 
 | Contaminante | Relación más marcada |
@@ -64,16 +62,6 @@ Los datos originales están en `data/raw` y los conjuntos listos para Power BI e
 - Los umbrales se comparan con promedios diarios como referencia visual, aunque la normativa define cada uno para periodos distintos (anual, diario o media de 8 horas).
 - Las estaciones de estos conjuntos no miden CO₂ ni CH₄. Los gases de efecto invernadero proceden solo del inventario anual (1990-2023), que no puede cruzarse día a día con la meteorología y termina antes que las series de calidad del aire.
 - No todas las estaciones miden todos los contaminantes, por lo que hay huecos en algunos municipios.
-
-## ▶️ Cómo reproducirlo
-
-```bash
-pip install pandas openpyxl
-cd scripts
-python air-q-data-ccaa-cleaning.py       # limpieza datos de la Comunidad
-python air-q-data-mad-city-cleaning.py   # limpieza datos de la ciudad de Madrid
-python hallazgos.py                      # correlaciones y reparto de emisiones del README
-```
 
 ## 📁 Estructura
 
