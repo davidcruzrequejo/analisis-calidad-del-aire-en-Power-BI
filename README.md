@@ -20,10 +20,10 @@ El dashboard permite:
 
 | Contaminante | Relación más marcada |
 |---|---|
-| NO₂ y CO | Bajan con el viento (ρ = −0,72 y −0,65) y suben con la presión (0,51 y 0,46) |
-| PM2,5 y PM10 | Bajan con el viento (−0,43 y −0,36); PM10 sube con la temperatura (0,43) |
-| O₃ | Sube con la radiación solar (0,75) y la temperatura (0,66) y baja con la humedad (−0,67) |
-| SO₂ | Sin relación apreciable (|ρ| ≤ 0,13) |
+| NO₂ y CO | Bajan con el viento y suben con la presión |
+| PM2,5 y PM10 | Bajan con el viento; PM10 sube con la temperatura |
+| O₃ | Sube con la radiación solar y la temperatura y baja con la humedad |
+| SO₂ | Sin relación apreciable |
 
 El patrón es coherente con la dispersión por el viento para los contaminantes primarios del tráfico y con la formación fotoquímica en el caso del ozono.
 
@@ -58,10 +58,10 @@ Los datos originales están en `data/raw` y los conjuntos listos para Power BI e
 
 ## ⚠️ Limitaciones
 
-- Las correlaciones usan la media de todas las estaciones de la ciudad: ocultan diferencias entre zonas y no demuestran causalidad.
-- Los umbrales se comparan con promedios diarios como referencia visual, aunque la normativa define cada uno para periodos distintos (anual, diario o media de 8 horas).
+- Las correlaciones usan la media de todas las estaciones de la ciudad: ocultan diferencias entre zonas y no demuestran causalidad, en el dashboard interactivo se pueden seleccionar las medidas por municipio en caso de la Comunidad de Madrid y por distrito en caso de la ciudad de Madrid, para poder ver el detalle de los datos por zona.
+- Los umbrales se comparan con promedios diarios como referencia visual, aunque la normativa define cada uno para periodos distintos (anual, diario o media de 8 horas). Sin embargo, en el dashboard se permite seleccionar el detalle (año, mes, día) en el eje temporal de los gráficos para cada contaminante seleccionado, de forma que los gráficos permiten visualizar cada diferencia con los umbrales en la escala correspondiente.
 - Las estaciones de estos conjuntos no miden CO₂ ni CH₄. Los gases de efecto invernadero proceden solo del inventario anual (1990-2023), que no puede cruzarse día a día con la meteorología y termina antes que las series de calidad del aire.
-- No todas las estaciones miden todos los contaminantes, por lo que hay huecos en algunos municipios.
+- No todas las estaciones miden todos los contaminantes, por lo que hay huecos en algunos municipios. Se muestra la tabla de medidas por estación en la hoja del dashboard correspondiente a contaminantes por municipio, para ver el detalle de que medidas se dispone.
 
 ## 📁 Estructura
 
